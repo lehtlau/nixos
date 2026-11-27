@@ -24,6 +24,7 @@
       gimp
       mediawriter
       gnome-calculator
+      telegram-desktop
     ])
     ++ (with pkgs-unstable; [
       discord # Voice and text chat

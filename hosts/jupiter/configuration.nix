@@ -12,7 +12,7 @@
     ./hardware-configuration.nix
     # De module, imports both desktop envinment and packages
     #system config
-    "${root}/modules/system/kernel/lts.nix"
+    "${root}/modules/system/kernel/latest.nix"
     "${root}/modules/system/boot/grub.nix"
     "${root}/modules/system/input"
     "${root}/modules/system/audio"
